@@ -39,7 +39,22 @@
     <div class="card">
       <h3>quiz_game.py</h3>
       <p>Interactive MCQ Quiz Game. It asks questions, checks answers and shows the final score.</p>
-      <a href="https://github.com/onic9/Portfolio_/blob/main/quiz_game.py" target="_blank">view code</a>
+      <questions = {
+    "Capital of India?": "delhi",
+    "2 + 2 = ": "4",
+    "1 foot = ": "12 inches",
+    "Largest planet?": "jupiter",
+    "H2O is?": "water"
+}
+score = 0
+for q, ans in questions.items():
+    user = input(q + " ").lower()
+    if user == ans:
+        print("Correct")
+        score += 1
+    else:
+        print("Wrong, answer is", ans)
+print("Your Score:", score, "/", len(questions))>
     </div>
     <div class="card">
       <h3>library_system.py</h3>
