@@ -1,7 +1,7 @@
 questions = {
     "Capital of India?": "delhi",
-    "2 + 2 = ?": "4",
-    "Which language is this?": "python",
+    "2 + 2 = ": "4",
+    "1 foot = ": "12 inches",
     "Largest planet?": "jupiter",
     "H2O is?": "water"
 }
