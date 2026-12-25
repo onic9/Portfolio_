@@ -29,7 +29,7 @@
 <section id="about">
   <h2>About Me</h2>
   <p>I study in Class XI-A at PM SHRI Kendriya Vidyalaya Tamulpur. My interests are technology,
-  programming and web designing. My goal is to become a good software developer
+  ,play sports,programming and web designing. My goal is to become a good software developer
   and build useful applications for people.</p>
 </section>
 
@@ -59,12 +59,44 @@ print("Your Score:", score, "/", len(questions))>
     <div class="card">
       <h3>library_system.py</h3>
       <p>Book Inventory Management System. It can add, search, issue and return books.</p>
-      <a href="https://github.com/onic9/Portfolio_/blob/main/library_system.py" target="_blank">view code</a>
+      <books = {"Python Basics": 5, "Maths XI": 3, "Chemistry XI": 4}
+
+while True:
+    print("\n1. Show Books  2. Issue Book  3. Return Book  4. Exit")
+    choice = input("Enter choice: ")
+    if choice == "1":
+        for book, qty in books.items():
+            print(book, "-", qty)
+    elif choice == "2":
+        name = input("Book name: ")
+        if name in books and books[name] > 0:
+            books[name] -= 1
+            print("Book issued")
+        else:
+            print("Book not available")
+    elif choice == "3":
+        name = input("Book name: ")
+        books[name] = books.get(name, 0) + 1
+        print("Book returned")
+    elif choice == "4":
+        break>
     </div>
     <div class="card">
       <h3>password_tool.py</h3>
       <p>Password Generator and Strength Checker. It creates strong passwords and checks their safety.</p>
-      <a href="https://github.com/onic9/Portfolio_/blob/main/password_tool.py" target="_blank">view code</a>
+      <import random, string
+
+length = int(input("Enter password length: "))
+chars = string.ascii_letters + string.digits + "@#$%"
+password = "".join(random.choice(chars) for i in range(length))
+print("Generated Password:", password)
+
+if length >= 12:
+    print("Strength: Strong")
+elif length >= 8:
+    print("Strength: Medium")
+else:
+    print("Strength: Weak")>
     </div>
   </div>
 </section>
